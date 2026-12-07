@@ -433,7 +433,8 @@ img {
   color: var(--muted);
 }
 .page-hero {
-  background: linear-gradient(115deg, var(--deep), #0d376a);
+ /* background: linear-gradient(115deg, var(--deep), #0d376a);*/
+  background: linear-gradient(to right, var(--deep), black);
   color: #fff;
   padding: 96px 0 78px;
 }
