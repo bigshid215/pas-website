@@ -565,10 +565,7 @@ textarea {
 }
 
 
-.footer a:hover {
-  color: var(--white);
- 
-}
+
 .footer-bottom {
   border-top: 1px solid #203754;
   margin-top: 44px;
