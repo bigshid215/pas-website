@@ -764,6 +764,10 @@ textarea {
 .carousel-slide {
     min-width: 100%;
 }
+  .mainshield{
+  height:200px;
+  width: 200px;
+}
 
 .carousel-slide img {
     width: 100%;
