@@ -682,6 +682,13 @@ textarea {
   .container {
     width: min(calc(100% - 28px), var(--max));
   }
+  .page-hero-main{
+   height: 300px;
+  width: 100%;
+  background-image: url('../images/main_brothers_img.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;       
+}
   .brand-text span {
     display: none;
   }
