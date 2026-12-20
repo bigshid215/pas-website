@@ -35,6 +35,15 @@ background-color: var(--blue);
   height:300px;
   width: 300px;
 }
+.carousel-container {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
 
 a {
   color: inherit;
@@ -743,6 +752,15 @@ textarea {
 
 .container h1{
   display: none;
+}
+  .carousel-container {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
 }
 
 
