@@ -684,6 +684,7 @@ textarea {
   background-size: cover;   
  
 }
+}
 
 @media (max-width: 600px) {
   .container {
