@@ -821,4 +821,31 @@ textarea {
 .carousel-dots .active {
     background: #0033cc; /* Sigma Royal Blue */
 }
+  .card_1{
+  background-image: url('../images/brotherhood.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 8px 28px rgba(9, 30, 66, 0.05);
+  color: var(--white);
+    height:300px;
+    width:100%;
+}
+  .card_2{
+  background-image:  url('../images/scholarshipimg.jpg'); 
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 8px 28px rgba(9, 30, 66, 0.05);
+  color: var(--white);
+    height:300px;
+    width:100%;
+}
 }
