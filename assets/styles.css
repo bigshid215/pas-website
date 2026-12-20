@@ -685,7 +685,7 @@ textarea {
  
 }
 }
-}
+
 @media (max-width: 600px) {
   .container {
     width: min(calc(100% - 28px), var(--max));
@@ -747,15 +747,7 @@ textarea {
 
 
 
-.carousel-container {
-    position: relative;
-    width: 80%;
-    max-width: 900px;
-    margin: 40px auto;
-    overflow: hidden;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-}
+
 
 .carousel-track {
     display: flex;
