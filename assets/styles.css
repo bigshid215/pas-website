@@ -763,7 +763,7 @@ textarea {
 .carousel-track {
     display: flex;
     transition: transform 0.5s ease-in-out;
-}
+
 }
 .carousel-slide {
     min-width: 100%;
@@ -821,4 +821,4 @@ textarea {
 .carousel-dots .active {
     background: #0033cc; /* Sigma Royal Blue */
 }
-}
+
