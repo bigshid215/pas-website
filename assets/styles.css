@@ -745,7 +745,7 @@ textarea {
 .container h1{
   display: none;
 }
-}
+
   .carousel-container {
     position: relative;
     width: 80%;
@@ -821,5 +821,5 @@ textarea {
 .carousel-dots .active {
     background: #0033cc; /* Sigma Royal Blue */
 }
-
+}
 
